@@ -56,4 +56,4 @@ Gemini's terms require you to be 18 or older. The extension isn't intended for a
 
 ## Changes and contact
 
-If this policy changes, the new version will be posted here with a new date. Questions: [arpitvinshu@gmail.com](mailto:arpitvinshu@gmail.com)
+If this policy changes, the new version will be posted here with a new date. Questions: [hello@shipronin.com](mailto:hello@shipronin.com)
