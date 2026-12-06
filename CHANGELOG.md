@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2 — A new feedback address
+
+Changed
+
+- **Feedback** now writes to hello@shipronin.com, the address on the website and in the privacy policy.
+
 ## 1.2.1 — Copy works in today's answers
 
 Fixed
