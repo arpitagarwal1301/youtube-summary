@@ -56,7 +56,7 @@ export const DEFAULT_LINKS = {
   github: REPO,
   whatsNew: `${REPO}/releases`,
   sponsor: 'https://github.com/sponsors/arpitagarwal1301',
-  feedback: 'mailto:arpitvinshu@gmail.com?subject=Know%20It%20feedback',
+  feedback: 'mailto:hello@shipronin.com?subject=Know%20It%20feedback',
   /** Added to answers that are copied, so people who see one can find the extension. */
   share: SITE,
   privacy: `${SITE}/privacy`,
